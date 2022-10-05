@@ -1,0 +1,28 @@
+{
+  "configurations" : [
+    {
+      "id" : "D4746E77-E2EE-4E5E-93C6-D51E22F7BED3",
+      "name" : "Configuration 1",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:DDMathParser.xcodeproj",
+      "identifier" : "55113C031FC35AC7001E508D",
+      "name" : "Demo"
+    }
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:DDMathParser.xcodeproj",
+        "identifier" : "559B3F011B74063600000108",
+        "name" : "MathParserTests"
+      }
+    }
+  ],
+  "version" : 1
+}
